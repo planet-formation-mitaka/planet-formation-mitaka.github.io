@@ -120,16 +120,38 @@ nav a:hover{color:var(--acc)}
     <th><span lang="ja">受入担当</span><span lang="en">Host</span></th>
   </tr></thead><tbody id="vis"></tbody></table>
   <details id="vpast" hidden style="margin-top:16px"><summary style="cursor:pointer;color:var(--acc)"><span lang="ja">過去のビジター</span><span lang="en">Past visitors</span></summary><table class="sem"><tbody id="visp"></tbody></table></details>
+  <a class="more" href="#visiting"><span lang="ja">訪問される方・受入担当者の方へ</span><span lang="en">Information for visitors and hosts</span> ↓</a>
+</div></section>
+
+<section id="members"><div class="w">
+  <h2><span lang="ja">研究者</span><span lang="en">People</span></h2>
+  <div id="mlist"></div>
+</div></section>
 
 <style>
-.vg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 48px;margin-top:40px}
-.vg h3{font-size:22px;grid-column:1/-1;margin-bottom:4px}.vg h4{font-size:16px;margin:16px 0 4px}
+.pap{list-style:none;padding:0;margin:0}.pap li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.pap .d{color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums}.pap .t{font-weight:600;line-height:1.4}.pap .t a{color:var(--ink);text-decoration:none}.pap .t a:hover{color:var(--acc)}
+.pap .a{font-size:14px}.pap .a b{font-weight:600}.pap .j{font-size:14px;color:var(--mut)}
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:15px}.more:hover{border-color:var(--acc);color:var(--acc)}
+@media(max-width:600px){.pap li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section id="research"><div class="w">
+  <h2><span lang="ja">論文</span><span lang="en">Papers</span></h2>
+  <p style="margin:-8px 0 16px;color:var(--mut);font-size:14px"><span lang="ja">ここに載っている研究者が著者に含まれる新着論文です。arXivへの投稿をもとに毎週月曜に自動で更新しています。随時確認していますが、同姓同名の別人の論文などが一時的に含まれる場合があります。日付は論文としての出版日でなくarXivへの投稿日です。</span><span lang="en">Recent papers by the people listed here, updated automatically every Monday based on arXiv submissions. We check the list regularly, but it may occasionally include papers by other researchers with the same name. Dates are arXiv submission dates, not publication dates.</span></p>
+  <ul class="pap" id="plist"></ul>
+  <a class="more" id="morep" href="papers.html"><span lang="ja">論文の一覧を見る</span><span lang="en">Full list of papers</span> →</a>
+</div></section>
+
+<style>
+.vg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 48px}
+.vg h3{font-size:22px;grid-column:1/-1;margin-bottom:4px}.vg h4{font-size:16px;margin:16px 0 4px}.vg h4:first-child{margin-top:0}
 .vg p,.vg ul{margin:0 0 8px;font-size:15px}.vg ul{padding-left:1.2em}
 .vg img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line)}.vg .cap{font-size:13px;color:var(--mut);margin-top:6px}
 @media(max-width:800px){.vg{grid-template-columns:minmax(0,1fr)}}
 </style>
-<div class="vg" id="visiting">
-  <h3><span lang="ja">訪問される方へ</span><span lang="en">Visiting us</span></h3>
+<section id="visiting"><div class="w">
+  <h2><span lang="ja">訪問される方へ</span><span lang="en">Visiting us</span></h2>
+<div class="vg">
   <div lang="ja">
     <h4>羽田空港から</h4>
     <p>直通のリムジンバスで調布駅へ行き、調布駅北口から小田急バス「境91」の<b>武蔵境駅行き</b>に乗り換えて「天文台前」で降ります。調布駅からは、同じ境91でも狛江行きは逆方向なので、乗らないでください。</p>
@@ -166,25 +188,6 @@ nav a:hover{color:var(--acc)}
     <li>Reserve a guest space by following the room-allocation instructions on the Division of Science internal page.</li>
   </ul>
 </div>
-</div></section>
-
-<section id="members"><div class="w">
-  <h2><span lang="ja">研究者</span><span lang="en">People</span></h2>
-  <div id="mlist"></div>
-</div></section>
-
-<style>
-.pap{list-style:none;padding:0;margin:0}.pap li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
-.pap .d{color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums}.pap .t{font-weight:600;line-height:1.4}.pap .t a{color:var(--ink);text-decoration:none}.pap .t a:hover{color:var(--acc)}
-.pap .a{font-size:14px}.pap .a b{font-weight:600}.pap .j{font-size:14px;color:var(--mut)}
-.more{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:15px}.more:hover{border-color:var(--acc);color:var(--acc)}
-@media(max-width:600px){.pap li{grid-template-columns:minmax(0,1fr);gap:2px}}
-</style>
-<section id="research"><div class="w">
-  <h2><span lang="ja">論文</span><span lang="en">Papers</span></h2>
-  <p style="margin:-8px 0 16px;color:var(--mut);font-size:14px"><span lang="ja">ここに載っている研究者が著者に含まれる新着論文です。arXivへの投稿をもとに毎週月曜に自動で更新しています。随時確認していますが、同姓同名の別人の論文などが一時的に含まれる場合があります。日付は論文としての出版日でなくarXivへの投稿日です。</span><span lang="en">Recent papers by the people listed here, updated automatically every Monday based on arXiv submissions. We check the list regularly, but it may occasionally include papers by other researchers with the same name. Dates are arXiv submission dates, not publication dates.</span></p>
-  <ul class="pap" id="plist"></ul>
-  <a class="more" id="morep" href="papers.html"><span lang="ja">論文の一覧を見る</span><span lang="en">Full list of papers</span> →</a>
 </div></section>
 
 <style>
