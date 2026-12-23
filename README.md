@@ -16,7 +16,7 @@
 
 1. 公開CSVのURLを `.github/workflows/update-sheet.yml` に書く（このURLは公開されるので、公開してよいタブのものだけ）
    - `SEMINARS_CSV_URL`: **`public` タブ**のCSV（設定済み。`seminars` タブは Zoom 情報や内部メモを含むので公開しない）
-   - `VISITORS_CSV_URL`: `visitors` タブのCSV（未設定。その間 `visitors.js` は更新しない）
+   - `VISITORS_CSV_URL`: `visitors` タブのCSV（設定済み。このタブに書いたことはすべて公開される）
 2. Actions の **Update seminars and visitors** を手動で実行して確認する。以後は6時間ごとに動く
 3. **Update papers** は毎週月曜の朝に動く。出版後の雑誌名に書き換えるには、Secrets に `ADS_API_TOKEN` を登録する
 4. 正式公開のとき: 3つのHTMLの `TEST-VERSION` の部分と `<title>` の `[テスト版]` を消し、`robots.txt` を消す

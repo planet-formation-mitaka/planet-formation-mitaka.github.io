@@ -20,7 +20,7 @@ jobs:
       - name: Read the spreadsheet
         env:
           SEMINARS_CSV_URL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQNRqC6ZCLxSBECa7IUhcnWSf9U6C5FQtJZooCbdW0cSCErNcrfK2G8uqDQ2ZMVjALzwN8rArHPYvp0/pub?gid=386122390&single=true&output=csv"   # public タブだけ（公開情報のみ）
-          VISITORS_CSV_URL: ""   # visitors タブを公開したら、そのCSVのURLを書く
+          VISITORS_CSV_URL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQNRqC6ZCLxSBECa7IUhcnWSf9U6C5FQtJZooCbdW0cSCErNcrfK2G8uqDQ2ZMVjALzwN8rArHPYvp0/pub?gid=2129153049&single=true&output=csv"   # visitors タブ（全体が公開される）
         run: python3 tools/update_sheet.py "$SEMINARS_CSV_URL" "$VISITORS_CSV_URL"
       - name: Commit if changed
         run: |
