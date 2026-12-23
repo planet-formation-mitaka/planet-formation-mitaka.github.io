@@ -33,3 +33,4 @@ window.SEMINARS = [
   "time": "13:00–15:00"
  }
 ];
+

@@ -11,7 +11,6 @@ permissions:
 
 jobs:
   update:
-    if: ${{ vars.SEMINARS_CSV_URL != '' }}   # VISITORS_CSV_URL は未設定でもよい
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -20,8 +19,8 @@ jobs:
           python-version: "3.12"
       - name: Read the spreadsheet
         env:
-          SEMINARS_CSV_URL: ${{ vars.SEMINARS_CSV_URL }}
-          VISITORS_CSV_URL: ${{ vars.VISITORS_CSV_URL }}
+          SEMINARS_CSV_URL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQNRqC6ZCLxSBECa7IUhcnWSf9U6C5FQtJZooCbdW0cSCErNcrfK2G8uqDQ2ZMVjALzwN8rArHPYvp0/pub?gid=386122390&single=true&output=csv"   # public タブだけ（公開情報のみ）
+          VISITORS_CSV_URL: ""   # visitors タブを公開したら、そのCSVのURLを書く
         run: python3 tools/update_sheet.py "$SEMINARS_CSV_URL" "$VISITORS_CSV_URL"
       - name: Commit if changed
         run: |
