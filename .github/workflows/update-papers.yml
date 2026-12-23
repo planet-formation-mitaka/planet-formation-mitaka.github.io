@@ -1,0 +1,35 @@
+# arXiv を検索して papers.js を更新し、出版済みの論文は雑誌情報に書き換える
+name: Update papers
+
+on:
+  # 手動実行で結果を確認してから、次の2行の # を外す（日本時間 月曜 6:23）
+  # schedule:
+  #   - cron: "23 21 * * 0"
+  workflow_dispatch:        # Actions の画面から手動でも実行できるようにする
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Search arXiv and update papers.js
+        env:
+          ADS_API_TOKEN: ${{ secrets.ADS_API_TOKEN }}   # 出版情報の確認に使う（SciX/ADS の API キー）
+        run: python3 tools/update_papers.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet papers.js; then
+            echo "No new papers."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add papers.js
+          git commit -m "Update papers.js from arXiv ($(date -u +%Y-%m-%d))"
+          git push

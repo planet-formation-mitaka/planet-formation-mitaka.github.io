@@ -1,0 +1,3 @@
+# TEST-VERSION: 公開前に削除（または中身を変更）
+User-agent: *
+Disallow: /

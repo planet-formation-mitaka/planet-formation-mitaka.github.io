@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- TEST-VERSION: 公開前に削除（検索エンジンに載せない設定） -->
+<meta name="robots" content="noindex, nofollow">
+<title>[テスト版] 論文一覧 | 惑星形成研究 in 三鷹</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e8edf0);--mut:light-dark(#5b6670,#9aa8b2);--line:light-dark(#d9e1e6,#2a3a44);--pan:light-dark(#f2f2f2,#222b30);--acc:light-dark(#9a4f1c,#e6a568);--red:#e3120b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4","Noto Sans JP",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:20px}
+a{color:var(--acc)}a:hover{text-decoration-thickness:2px}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+/* トップ画像より下の本文をやや内側に寄せる */
+section:not(#top)>.w,footer .w{padding-left:calc(clamp(16px,4vw,40px) + clamp(10px,2.5vw,28px));padding-right:calc(clamp(16px,4vw,40px) + clamp(10px,2.5vw,28px))}
+section{padding:0 0 56px}
+section>.w{border-top:1px solid var(--line);padding-top:56px}
+html[data-lang=ja] [lang=en],html[data-lang=en] [lang=ja]{display:none}
+html{scroll-padding-top:72px}.scroll{overflow-x:auto}
+button{font:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<!-- TEST-VERSION: 公開前にここから削除 -->
+<style>.testbar{background:light-dark(#fff3cd,#3d3418);color:light-dark(#664d03,#ffe08a);border-bottom:1px solid light-dark(#f0d58a,#6b5a20);font-size:13px;text-align:center;padding:6px 12px}</style>
+<div class="testbar" role="note"><b lang="ja">テスト版</b><b lang="en">Test version</b> — <span lang="ja">掲載内容は確認中のため、正確でない情報を含む場合があります。</span><span lang="en">Content is under review and may contain inaccuracies.</span></div>
+<!-- TEST-VERSION: ここまで削除 -->
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
+.brand{font-weight:600;font-size:17px;text-decoration:none;color:var(--ink);line-height:1.2}
+
+.brand small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;padding:10px 10px;font-size:15px}
+nav a:hover{color:var(--acc)}
+#lg{border:1px solid var(--line);background:none;color:var(--ink);border-radius:6px;min-height:40px;padding:0 12px;font-size:14px}
+</style>
+<header><div class="w">
+  <a class="brand" href="index.html"><span lang="ja">惑星形成研究 in 三鷹</span><span lang="en">Planet Formation Research in Mitaka</span></a>
+  <nav>
+    <a href="index.html#seminars"><span lang="ja">セミナー</span><span lang="en">Seminars</span></a>
+    <a href="index.html#visitors"><span lang="ja">ビジター</span><span lang="en">Visitors</span></a>
+    <a href="index.html#members"><span lang="ja">研究者</span><span lang="en">People</span></a>
+    <a href="index.html#research"><span lang="ja">研究</span><span lang="en">Research</span></a>
+    <a href="index.html#links"><span lang="ja">リンク・アクセス</span><span lang="en">Links &amp; Access</span></a>
+  </nav>
+  <button id="lg" type="button" aria-label="Switch language">English</button>
+</div></header>
+<style>
+.pap{list-style:none;padding:0;margin:0}.pap li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.pap .d{color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums}.pap .t{font-weight:600;line-height:1.4}.pap .t a{color:var(--ink);text-decoration:none}.pap .t a:hover{color:var(--acc)}
+.pap .a{font-size:14px}.pap .a b{font-weight:600}.pap .j{font-size:14px;color:var(--mut)}
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:15px}.more:hover{border-color:var(--acc);color:var(--acc)}
+@media(max-width:600px){.pap li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<style>
+.yrnav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.yrnav a{padding:6px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px}.yrnav a:hover{border-color:var(--acc);color:var(--acc)}
+.yr{padding-top:28px}.yr h3{font-size:24px;padding-bottom:8px;border-bottom:1px solid var(--ink);display:flex;align-items:baseline;gap:10px}.yr h3 small{font:400 14px Inter,"Noto Sans JP",sans-serif;color:var(--mut)}
+.back{color:var(--mut);font-size:14px;text-decoration:none}.back:hover{color:var(--acc)}
+footer{padding:0 0 28px;color:var(--mut);font-size:13px}footer .w{border-top:1px solid var(--line);padding-top:28px}
+</style>
+<section id="papers" style="padding-top:40px"><div class="w" style="border:0;padding-top:0">
+  <p style="margin:0 0 12px"><a class="back" href="index.html#research">← <span lang="ja">トップに戻る</span><span lang="en">Back to top</span></a></p>
+  <h2><span lang="ja">論文一覧</span><span lang="en">Papers</span></h2>
+  <p style="margin:-8px 0 20px;color:var(--mut);font-size:14px"><span lang="ja">ここに載っている研究者が著者に含まれる新着論文です。年ごとに新しい順に並んでいます。日付は、論文が出版された日付ではなく、arXivへの投稿日です。</span><span lang="en">Recent papers by the people listed here, newest first by year. Dates are arXiv submission dates, not publication dates.</span></p>
+  <nav class="yrnav" id="yrnav" aria-label="Years"></nav>
+  <div id="years"></div>
+</div></section>
+<footer><div class="w"><span lang="ja">最終更新</span><span lang="en">Last updated</span>: <span id="upd"></span></div></footer>
+
+<script src="data.js"></script>
+<script src="members.js"></script>
+<script src="former-members.js"></script>
+<script src="papers.js"></script>
+<script>
+{
+const S=window.SITE||{};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const root=document.documentElement,$=id=>document.getElementById(id);
+let lang='ja';try{lang=localStorage.getItem('lang')||(navigator.language.startsWith('ja')?'ja':'en')}catch(e){}
+const setLang=l=>{lang=l;root.dataset.lang=l;root.lang=l;$('lg').textContent=l==='ja'?'English':'日本語';try{localStorage.setItem('lang',l)}catch(e){}};
+$('lg').addEventListener('click',()=>setLang(lang==='ja'?'en':'ja'));setLang(lang);
+const norm=v=>String(v||'').trim().toLowerCase();
+/* 研究者の名前（太字用） */
+const mnames=new Set(String(window.MEMBERS_TEXT||'').split('\n').map(l=>l.match(/^\s*(名前|Name)\s*[:：]\s*(.+)$/i)).filter(Boolean).map(m=>m[2].trim()).concat(String(window.FORMER_MEMBERS_TEXT||'').split('\n').map(l=>l.trim()).filter(l=>l&&!l.startsWith('#')))); /* 以前のメンバー（former-members.js）も太字に */
+/* papers.js */
+const PK={'日付':'date','タイトル':'title','著者':'authors','雑誌':'journal','url':'url'};
+const paps=String(window.PAPERS_TEXT||'').split(/\n\s*\n/).map(b=>{const p={};
+  for(const line of b.split('\n')){const i=line.search(/[:：]/);if(i<0)continue;const k=PK[norm(line.slice(0,i))];if(k)p[k]=line.slice(i+1).trim()}
+  const m=String(p.date||'').match(/(\d{4})\D+(\d{1,2})(?:\D+(\d{1,2}))?/);if(!m||!p.title)return null;
+  p.date=`${m[1]}-${m[2].padStart(2,'0')}`+(m[3]?`-${m[3].padStart(2,'0')}`:'');p.year=m[1];
+  let a=String(p.authors||'').split(/\s*,\s*/).filter(Boolean);
+  if(a.length&&/^et\.?\s*al\.?$/i.test(a[a.length-1])){a.pop();p.et_al=true}
+  p.authors=a;return p}).filter(Boolean).sort((a,b)=>b.date.localeCompare(a.date));
+const au=p=>p.authors.map(x=>mnames.has(x)?`<b>${esc(x)}</b>`:esc(x)).join(', ')+(p.et_al?' et al.':'');
+const li=p=>`<li><span class="d">${esc(p.date)}</span><div><div class="t">${p.url?`<a href="${esc(p.url)}">${esc(p.title)}</a>`:esc(p.title)}</div><div class="a">${au(p)}</div><div class="j">${esc(p.journal||'')}</div></div></li>`;
+const years=[...new Set(paps.map(p=>p.year))];
+$('yrnav').innerHTML=years.map(y=>`<a href="#y${esc(y)}">${esc(y)}</a>`).join('');
+$('years').innerHTML=years.map(y=>{const ps=paps.filter(p=>p.year===y);return `<div class="yr" id="y${esc(y)}"><h3>${esc(y)} <small>${ps.length}<span lang="ja"> 本</span><span lang="en"> papers</span></small></h3><ul class="pap">${ps.map(li).join('')}</ul></div>`}).join('');
+$('upd').textContent=S.updated||'';
+}
+</script>
+</body>
+</html>

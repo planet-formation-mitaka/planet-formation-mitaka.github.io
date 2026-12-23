@@ -1,0 +1,34 @@
+# Google スプレッドシート（公開CSV）から seminars.js と visitors.js を作り直す
+name: Update seminars and visitors
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # 6時間ごと
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    if: ${{ vars.SEMINARS_CSV_URL != '' && vars.VISITORS_CSV_URL != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Read the spreadsheet
+        env:
+          SEMINARS_CSV_URL: ${{ vars.SEMINARS_CSV_URL }}
+          VISITORS_CSV_URL: ${{ vars.VISITORS_CSV_URL }}
+        run: python3 tools/update_sheet.py "$SEMINARS_CSV_URL" "$VISITORS_CSV_URL"
+      - name: Commit if changed
+        run: |
+          if git diff --quiet seminars.js visitors.js; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seminars.js visitors.js
+          git commit -m "Update seminars and visitors from the spreadsheet"
+          git pull --rebase
+          git push
