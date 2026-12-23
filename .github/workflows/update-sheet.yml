@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   update:
-    if: ${{ vars.SEMINARS_CSV_URL != '' && vars.VISITORS_CSV_URL != '' }}
+    if: ${{ vars.SEMINARS_CSV_URL != '' }}   # VISITORS_CSV_URL は未設定でもよい
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5

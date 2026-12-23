@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Google スプレッドシートの公開CSVから seminars.js と visitors.js を作る。
 
-使い方: python3 tools/update_sheet.py <public タブのCSV> <visitors タブのCSV>   （URL でもファイルでもよい）
+使い方: python3 tools/update_sheet.py <public タブのCSV> [<visitors タブのCSV>]   （URL でもファイルでもよい。visitors は省略可）
 問題が1つでもあれば何も書き換えずに止まる（サイトには直前の内容が残る）。
 """
 import csv, io, json, re, sys, urllib.request
@@ -68,7 +68,8 @@ def main():
         if not d["speaker"]:
             errors.append(f"{w}: speaker が空です")
         sem.append({k: v for k, v in d.items() if v})
-    for n, d in table(read(sys.argv[2]), VIS, "visitors", errors):
+    with_vis = len(sys.argv) > 2 and sys.argv[2] != ""   # 省略時は visitors.js に触らない
+    for n, d in table(read(sys.argv[2]), VIS, "visitors", errors) if with_vis else []:
         w = f"visitors {n}行目"
         d["arrival"] = iso(d["arrival"], w, errors)
         if d["departure"]:
@@ -83,6 +84,8 @@ def main():
     sem.sort(key=lambda s: (s["date"], s.get("time", "")), reverse=True)
     vis.sort(key=lambda s: s["arrival"], reverse=True)
     for f, var, x in (("seminars.js", "SEMINARS", sem), ("visitors.js", "VISITORS", vis)):
+        if var == "VISITORS" and not with_vis:
+            continue
         (ROOT / f).write_text("/* 自動生成。直接編集せず、Google スプレッドシートを編集してください。 */\n"
                               f"window.{var} = {json.dumps(x, ensure_ascii=False, indent=1)};\n", encoding="utf-8")
     print(f"seminars {len(sem)}, visitors {len(vis)}")

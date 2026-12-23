@@ -16,7 +16,7 @@
 
 1. Settings → Secrets and variables → Actions → **Variables** に、公開CSVのURLを登録する
    - `SEMINARS_CSV_URL`: **`public` タブ**のCSV（`seminars` タブは Zoom 情報や内部メモを含むので公開しない）
-   - `VISITORS_CSV_URL`: `visitors` タブのCSV
+   - `VISITORS_CSV_URL`: `visitors` タブのCSV（未設定でもよい。その間 `visitors.js` は更新しない）
 2. Actions の **Update seminars and visitors** を手動で実行して確認する。以後は6時間ごとに動く
 3. **Update papers** は毎週月曜の朝に動く。出版後の雑誌名に書き換えるには、Secrets に `ADS_API_TOKEN` を登録する
 4. 正式公開のとき: 3つのHTMLの `TEST-VERSION` の部分と `<title>` の `[テスト版]` を消し、`robots.txt` を消す
