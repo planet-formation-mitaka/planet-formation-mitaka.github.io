@@ -219,7 +219,7 @@ S.affiliations=S.affiliations||[];
 { /* members.js のテキストを読み取る */
   const norm=v=>String(v||'').trim().toLowerCase();
   const pick=(list,v)=>{const n=norm(v);return list.find(x=>[x.id,x.name_ja,x.name_en,...(x.keys||[])].some(k=>norm(k)===n))};
-  const K={'名前':'name_ja','name':'name_en','職位':'position_ja','position':'position_en','指導教員':'adv_ja','advisor':'adv_en','所属':'aff','テーマ':'theme_ja','theme':'theme_en','url':'url','写真':'photo'};
+  const K={'名前':'name_ja','name':'name_en','職位':'position_ja','position':'position_en','指導教員':'adv_ja','supervisor':'adv_en','所属':'aff','テーマ':'theme_ja','theme':'theme_en','url':'url','写真':'photo'};
   const txt=window.MEMBERS_TEXT;
   if(typeof txt==='string') S.members=txt.split(/\n\s*\n/).map(b=>{const m={};
     for(const line of b.split('\n')){const i=line.search(/[:：]/);if(i<0)continue;const k=K[norm(line.slice(0,i))];if(k)m[k]=line.slice(i+1).trim()}
@@ -282,7 +282,7 @@ $('visp').innerHTML=old.map(vrow).join('');$('vpast').hidden=!old.length;
 }
 
 /* members */
-const mem=m=>`<li><span class="n">${m.url?`<a href="${esc(m.url)}">${B(m,'name')}</a>`:B(m,'name')}</span><span class="r">${B(m,'position')}${m.adv_ja||m.adv_en?`<br><span lang="ja">指導教員：${esc(m.adv_ja||m.adv_en)}</span><span lang="en">Advisor: ${esc(m.adv_en||m.adv_ja)}</span>`:''}</span><span class="th">${B(m,'theme')}</span></li>`;
+const mem=m=>`<li><span class="n">${m.url?`<a href="${esc(m.url)}">${B(m,'name')}</a>`:B(m,'name')}</span><span class="r">${B(m,'position')}${m.adv_ja||m.adv_en?`<br><span lang="ja">指導教員：${esc(m.adv_ja||m.adv_en)}</span><span lang="en">Supervisor${/[\/／]/.test(m.adv_en||'')?'s':''}: ${esc(m.adv_en||m.adv_ja)}</span>`:''}</span><span class="th">${B(m,'theme')}</span></li>`;
 $('mlist').innerHTML=`<ul class="mem">${S.members.map(mem).join('')}</ul>`;
 
 /* research, links, contact */

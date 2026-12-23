@@ -11,7 +11,7 @@
    ■ 項目
      名前     : 日本語の名前          Name     : 英語の名前
      職位     : 例) 准教授            Position : 例) Associate Professor
-     指導教員 : 学生のみ              Advisor  : 指導教員の英語名
+     指導教員 : 学生のみ              Supervisor  : 指導教員の英語名
      所属     : 科学研究部 / ABC（両方なら「科学研究部, ABC」）
      テーマ   : 研究テーマ（日本語）  Theme    : 研究テーマ（英語）
      URL      : 個人ページ（名前がリンクになります）
@@ -115,7 +115,7 @@ Name: Gabriel Teixeira Guimarães
 職位: 総研大 天文科学コース D3
 Position: Doctor's student (D3), SOKENDAI
 指導教員: 小久保 英一郎／野村 英子
-Advisor: Eiichiro Kokubo / Hideko Nomura
+Supervisor: Eiichiro Kokubo / Hideko Nomura
 所属: 科学研究部
 テーマ: 惑星系の軌道安定性、衛星の軌道力学
 Theme: Orbital stability of planetary systems, satellite dynamics
@@ -126,7 +126,7 @@ Name: Yuki Kambara
 職位: 東京大学 天文学専攻 D3
 Position: Doctor's student (D3), Astronomy, University of Tokyo
 指導教員: 小久保 英一郎
-Advisor: Eiichiro Kokubo
+Supervisor: Eiichiro Kokubo
 所属: 科学研究部
 テーマ: 微惑星リングからの原始惑星形成
 Theme: Growth of protoplanets in planetesimal rings
@@ -137,7 +137,7 @@ Name: Naoya Kitade
 職位: 総研大 天文科学コース D1
 Position: Doctor's student (D1), SOKENDAI
 指導教員: 片岡 章雅
-Advisor: Akimasa Kataoka
+Supervisor: Akimasa Kataoka
 所属: 科学研究部
 テーマ: 原始惑星系円盤の輻射輸送
 Theme: Radiative transfer in protoplanetary disks
@@ -148,7 +148,7 @@ Name: Yuichiro Ishida
 職位: 東京大学 天文学専攻 D1
 Position: Doctor's student (D1), Astronomy, University of Tokyo
 指導教員: 小久保 英一郎
-Advisor: Eiichiro Kokubo
+Supervisor: Eiichiro Kokubo
 所属: 科学研究部
 テーマ: 巨大衝突段階を予測する機械学習モデル
 Theme: Machine-learning models of the giant impact stage
@@ -159,7 +159,7 @@ Name: Taichi K. Watanabe
 職位: 総研大 天文科学コース M2
 Position: Master's student (M2), SOKENDAI
 指導教員: 片岡 章雅
-Advisor: Akimasa Kataoka
+Supervisor: Akimasa Kataoka
 所属: 科学研究部
 テーマ: ダスト成長、計算アルゴリズム
 Theme: Dust evolution, computational algorithm
@@ -170,7 +170,7 @@ Name: Hiroki Kitagawa
 職位: 総研大 天文科学コース M1
 Position: Master's student (M1), SOKENDAI
 指導教員: 野村 英子
-Advisor: Hideko Nomura
+Supervisor: Hideko Nomura
 所属: 科学研究部
 テーマ: 分子線探査、星惑星形成領域の物理・化学構造
 Theme: Molecular line surveys, physical and chemical structure of star- and planet-forming regions
