@@ -6,7 +6,8 @@
 
 | 内容 | 編集する場所 |
 |---|---|
-| セミナー、ビジター | **Google スプレッドシート**（`seminars.js` と `visitors.js` は自動生成。直接編集しない） |
+| セミナー、ビジター | **Google スプレッドシート**（`seminars.js` と `visitors.js` は自動生成。直接編集しない）。`publish` が yes の回だけが出る |
+| 2026年までのセミナー | `seminars-past.js`（固定） |
 | 研究者 | `members.js`（去った人の英語名は `former-members.js` へ） |
 | 論文 | `papers.js`（別人の論文は消し、IDを `tools/papers-exclude.txt` へ） |
 | リンク、住所、最終更新日 | `data.js` |
@@ -14,7 +15,7 @@
 ## 公開時の設定
 
 1. Settings → Secrets and variables → Actions → **Variables** に、公開CSVのURLを登録する
-   - `SEMINARS_CSV_URL`: **`public` タブ**のCSV（`seminars` タブは Zoom 情報を含むので公開しない）
+   - `SEMINARS_CSV_URL`: **`public` タブ**のCSV（`seminars` タブは Zoom 情報や内部メモを含むので公開しない）
    - `VISITORS_CSV_URL`: `visitors` タブのCSV
 2. Actions の **Update seminars and visitors** を手動で実行して確認する。以後は6時間ごとに動く
 3. **Update papers** は毎週月曜の朝に動く。出版後の雑誌名に書き換えるには、Secrets に `ADS_API_TOKEN` を登録する

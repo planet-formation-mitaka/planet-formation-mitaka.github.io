@@ -11,6 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SEM = ["date", "start", "end", "speaker", "affiliation", "title", "place", "host", "note", "slides", "abstract"]
 VIS = ["arrival", "departure", "name", "affiliation", "host", "url", "note"]
+FIRST = "2027-01-01"   # これより前は seminars-past.js（固定）
 PRIVATE = re.compile(r"zoom\.(us|com)/|passcode|パスコード|meet\.google\.com/|teams\.(microsoft|live)\.com/", re.I)
 
 
@@ -62,6 +63,8 @@ def main():
         d["date"] = iso(d["date"], w, errors)
         a, b = hhmm(d.pop("start"), w, errors), hhmm(d.pop("end"), w, errors)
         d["time"] = f"{a}–{b}" if a and b else (f"{a}–" if a else "")
+        if d["date"] and d["date"] < FIRST:
+            errors.append(f"{w}: {FIRST} より前の回は seminars-past.js にあります（重複するため表には書かない）")
         if not d["speaker"]:
             errors.append(f"{w}: speaker が空です")
         sem.append({k: v for k, v in d.items() if v})
@@ -75,8 +78,6 @@ def main():
         if not d["name"]:
             errors.append(f"{w}: name が空です")
         vis.append({k: v for k, v in d.items() if v})
-    if not sem:
-        errors.append("public: セミナーが1件もありません")
     if errors:
         sys.exit("更新を止めました。\n" + "\n".join(errors))
     sem.sort(key=lambda s: (s["date"], s.get("time", "")), reverse=True)

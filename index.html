@@ -156,6 +156,7 @@ footer{padding:0 0 28px;color:var(--mut);font-size:13px}footer .w{border-top:1px
 <script src="members.js"></script>
 <script src="former-members.js"></script>
 <script src="papers.js"></script>
+<script src="seminars-past.js"></script>
 <script src="seminars.js"></script>
 <script src="visitors.js"></script>
 <script>
@@ -184,7 +185,7 @@ S.affiliations=S.affiliations||[];
     if(a.length&&/^et\.?\s*al\.?$/i.test(a[a.length-1])){a.pop();p.et_al=true}
     p.authors=a;return p}).filter(Boolean);
   /* seminars.js */
-  S.seminars=(window.SEMINARS||[]).map(s=>({...s,series:'planet'}));
+  S.seminars=[...(window.SEMINARS||[]),...(window.SEMINARS_PAST||[])].map(s=>({...s,series:'planet'}));
 }
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const B=(o,k)=>`<span lang="ja">${esc(o[k+'_ja']||o[k+'_en'])}</span><span lang="en">${esc(o[k+'_en']||o[k+'_ja'])}</span>`;

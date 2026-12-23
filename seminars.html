@@ -105,6 +105,7 @@ footer{padding:0 0 28px;color:var(--mut);font-size:13px}footer .w{border-top:1px
 <footer><div class="w"><span lang="ja">最終更新</span><span lang="en">Last updated</span>: <span id="upd"></span></div></footer>
 
 <script src="data.js"></script>
+<script src="seminars-past.js"></script>
 <script src="seminars.js"></script>
 <script>
 {
@@ -116,7 +117,7 @@ const setLang=l=>{lang=l;root.dataset.lang=l;root.lang=l;$('lg').textContent=l==
 $('lg').addEventListener('click',()=>setLang(lang==='ja'?'en':'ja'));setLang(lang);
 const norm=v=>String(v||'').trim().toLowerCase();
 const pick=(list,v)=>{const n=norm(v);return list.find(x=>[x.id,x.name_ja,x.name_en,...(x.keys||[])].some(k=>norm(k)===n))};
-const sems=window.SEMINARS||[];
+const sems=[...(window.SEMINARS||[]),...(window.SEMINARS_PAST||[])];
 const today=new Date();today.setHours(0,0,0,0);
 const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const wd={ja:'日月火水木金土',en:['Sun','Mon','Tue','Wed','Thu','Fri','Sat']};
