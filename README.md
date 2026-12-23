@@ -17,7 +17,7 @@
    - `SEMINARS_CSV_URL`: **`public` タブ**のCSV（`seminars` タブは Zoom 情報を含むので公開しない）
    - `VISITORS_CSV_URL`: `visitors` タブのCSV
 2. Actions の **Update seminars and visitors** を手動で実行して確認する。以後は6時間ごとに動く
-3. **Update papers** を手動で実行し、`papers.js` を確認してから、`update-papers.yml` の `schedule` を有効にする
+3. **Update papers** は毎週月曜の朝に動く。出版後の雑誌名に書き換えるには、Secrets に `ADS_API_TOKEN` を登録する
 4. 正式公開のとき: 3つのHTMLの `TEST-VERSION` の部分と `<title>` の `[テスト版]` を消し、`robots.txt` を消す
 
 表に誤り（読めない日付、Zoom のURLなど）があると更新は止まり、直前の内容が残る。原因は Actions の実行記録に出る。

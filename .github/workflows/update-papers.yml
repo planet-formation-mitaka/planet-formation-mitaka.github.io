@@ -2,9 +2,8 @@
 name: Update papers
 
 on:
-  # 手動実行で結果を確認してから、次の2行の # を外す（日本時間 月曜 6:23）
-  # schedule:
-  #   - cron: "23 21 * * 0"
+  schedule:
+    - cron: "23 21 * * 0"   # UTC の日曜 21:23 = 日本時間の月曜 6:23
   workflow_dispatch:        # Actions の画面から手動でも実行できるようにする
 
 permissions:
