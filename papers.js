@@ -198,12 +198,6 @@ URL: https://arxiv.org/abs/2607.22169
 雑誌: arXiv:2607.13258
 URL: https://arxiv.org/abs/2607.13258
 
-日付: 2026/07/13
-タイトル: Evolution and Observable Properties of Rocky Planet Atmospheres
-著者: Marie-Luise Steinmeyer, Lena Noack, Philipp Baumeister, …, Keiko Hamano, et al.
-雑誌: Space Sci Rev 222, 56 (2026)
-URL: https://arxiv.org/abs/2607.11531
-
 日付: 2026/07/08
 タイトル: Ionized gas emission in protoplanetary disks with the SKAO
 著者: Greta Guidi, Christian Rab, Barbara Ercolano, …, Yinhao Wu, et al.
@@ -239,12 +233,6 @@ URL: https://arxiv.org/abs/2606.27289
 著者: Yinhao Wu, Jessica Speedie, Sebastián Pérez, …, Takahiro Ueda, et al.
 雑誌: arXiv:2606.25794
 URL: https://arxiv.org/abs/2606.25794
-
-日付: 2026/06/23
-タイトル: Coupled atmospHere Interior modeL Intercomparison (CHILI). I. Evolutionary Modelling - Primordial Magma Oceans of Earth and Venus
-著者: Harrison Nicholls, Joshua Krissansen-Totton, Tim Lichtenberg, …, Keiko Hamano, et al.
-雑誌: arXiv:2606.24757
-URL: https://arxiv.org/abs/2606.24757
 
 日付: 2026/06/22
 タイトル: MINDS: Complementary inclinations in the binary system HK Tau reveal gas- and ice-phase chemistry

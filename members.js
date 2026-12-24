@@ -101,15 +101,6 @@ Position: EACOA Fellow
 Theme: Magnetized disk winds, disk substructures, planet–disk interaction
 URL: https://yinhaowu.com/
 
-名前: 濱野 景子
-Name: Keiko Hamano
-職位: 日本学術振興会特別研究員
-Position: JSPS Research Fellow
-所属: 科学研究部
-テーマ: 系外惑星・惑星形成：マグマオーシャンと初期大気、地球型惑星の大気の多様性
-Theme: Exoplanets & planet formation: magma oceans and early atmospheres, diversity of terrestrial planet atmospheres
-URL: 
-
 名前: Gabriel Teixeira Guimarães
 Name: Gabriel Teixeira Guimarães
 職位: 総研大 天文科学コース D3

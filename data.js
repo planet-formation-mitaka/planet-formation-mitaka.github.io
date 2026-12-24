@@ -34,6 +34,8 @@ links: [
   { name_ja:"国立天文台 科学研究部", name_en:"NAOJ Division of Science", url:"https://sci.nao.ac.jp/main/" },
   { name_ja:"国立天文台 天文シミュレーションプロジェクト", name_en:"NAOJ Center for Computational Astrophysics", url:"https://www.cfca.nao.ac.jp/" },
   { name_ja:"総合研究大学院大学（総研大） 天文科学コース", name_en:"SOKENDAI Astronomical Science Program", url:"https://guas-astronomy.jp/", url_en:"https://guas-astronomy.jp/eng/" },
+  { name_ja:"東京大学 天文学専攻", name_en:"Department of Astronomy, The University of Tokyo", url:"https://www.astron.s.u-tokyo.ac.jp/", url_en:"https://www.astron.s.u-tokyo.ac.jp/en/" },
+  { name_ja:"東京大学 地球惑星科学専攻", name_en:"Department of Earth and Planetary Science, The University of Tokyo", url:"https://www.eps.s.u-tokyo.ac.jp/", url_en:"https://www.eps.s.u-tokyo.ac.jp/en/" },
   { name_ja:"国立天文台", name_en:"National Astronomical Observatory of Japan", url:"https://www.nao.ac.jp/" }
 ],
 contact: {
