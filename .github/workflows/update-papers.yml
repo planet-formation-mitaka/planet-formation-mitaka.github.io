@@ -3,7 +3,7 @@ name: Update papers
 
 on:
   schedule:
-    - cron: "23 21 * * 0"   # UTC の日曜 21:23 = 日本時間の月曜 6:23
+    - cron: "43 5 * * *"   # UTC の 5:43 = 日本時間の毎日 14:43（arXiv の新着が検索に出たあと）
   workflow_dispatch:        # Actions の画面から手動でも実行できるようにする
 
 permissions:

@@ -22,7 +22,7 @@ PAPERS = ROOT / "papers.js"
 EXCLUDE = ROOT / "tools" / "papers-exclude.txt"
 
 CATEGORIES = ["astro-ph.EP", "astro-ph.SR", "astro-ph.IM"]  # この分野（クロスリスト含む）から探す
-LOOKBACK_DAYS = 14          # 何日前の投稿までさかのぼって探すか（週1回実行なら少し余裕をもたせる）
+LOOKBACK_DAYS = 14          # 何日前の投稿までさかのぼって探すか（毎日実行。何日か失敗しても拾えるように余裕をもたせる）
 PAGE_SIZE = 1000            # 1回の問い合わせで取る件数（14日分はふつう1回で取りきれる）
 SKIP_MEMBERS = set()        # 同姓同名が多く、自動では別人ばかり拾う人（手で追加してください）
 ONLY_CATEGORIES = {         # この人は主分野がこれの論文だけを拾う（同姓同名対策）
