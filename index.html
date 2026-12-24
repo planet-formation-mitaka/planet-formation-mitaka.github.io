@@ -294,7 +294,7 @@ const drawPap=()=>{
   $('plist').innerHTML=paps.slice(0,shown).map(p=>`<li><span class="d">${esc(p.date)}</span><div><div class="t">${p.url?`<a href="${esc(p.url)}">${esc(p.title)}</a>`:esc(p.title)}</div><div class="a">${au(p)}</div><div class="j">${esc(p.journal||'')}</div></div></li>`).join('');
 };
 drawPap();
-$('llist').innerHTML=S.links.map(l=>`<li><a href="${esc(l.url)}">${B(l,'name')}</a></li>`).join('');
+$('llist').innerHTML=S.links.map(l=>`<li>${l.url_en?`<a lang="ja" href="${esc(l.url)}">${esc(l.name_ja)}</a><a lang="en" href="${esc(l.url_en)}">${esc(l.name_en)}</a>`:`<a href="${esc(l.url)}">${B(l,'name')}</a>`}</li>`).join('');
 $('contact').innerHTML=`<p>${B(S.contact,'address')}</p>`;
 $('upd').textContent=S.updated||'';
 }
