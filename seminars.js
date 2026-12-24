@@ -31,5 +31,14 @@ window.SEMINARS = [
   "place": "Conference Room #4 (C5-109)",
   "host": "Yukun Huang",
   "time": "13:00–15:00"
+ },
+ {
+  "date": "2027-01-18",
+  "speaker": "Ryuta Orihara",
+  "affiliation": "Science Tokyo",
+  "place": "Conference Room #4 (C5-109)",
+  "host": "Takahiro Ueda",
+  "note": "No Zoom option due to DoS meeting conflict",
+  "time": "13:00–15:00"
  }
 ];
