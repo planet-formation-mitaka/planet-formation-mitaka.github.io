@@ -22,3 +22,8 @@
 4. 正式公開のとき: 3つのHTMLの `TEST-VERSION` の部分と `<title>` の `[テスト版]` を消し、`robots.txt` を消す
 
 表に誤り（読めない日付、Zoom のURLなど）があると更新は止まり、直前の内容が残る。原因は Actions の実行記録に出る。
+
+## ビジター欄（一時的に非表示）
+
+いまはビジター欄を表示せず、`visitors` タブも読み込んでいない。戻すときは `VISITORS-HIDDEN` を検索し、
+3つのHTMLのメニューのコメントを外し、`index.html` の `hidden` を消し、`update-sheet.yml` に `"$VISITORS_CSV_URL"` を足す。

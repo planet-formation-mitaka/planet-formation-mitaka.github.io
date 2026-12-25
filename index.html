@@ -48,7 +48,7 @@ nav a:hover{color:var(--acc)}
   <a class="brand" href="#top"><span lang="ja">惑星形成研究 in 三鷹</span><span lang="en">Planet Formation Research in Mitaka</span></a>
   <nav>
     <a href="#seminars"><span lang="ja">セミナー</span><span lang="en">Seminars</span></a>
-    <a href="#visitors"><span lang="ja">ビジター</span><span lang="en">Visitors</span></a>
+    <!-- VISITORS-HIDDEN <a href="#visitors"><span lang="ja">ビジター</span><span lang="en">Visitors</span></a> -->
     <a href="#members"><span lang="ja">研究者</span><span lang="en">People</span></a>
     <a href="#research"><span lang="ja">論文</span><span lang="en">Papers</span></a>
     <a href="#links"><span lang="ja">リンク・アクセス</span><span lang="en">Links &amp; Access</span></a>
@@ -113,7 +113,8 @@ nav a:hover{color:var(--acc)}
 .mem .n{font-weight:600}.mem .r{font-size:14px;color:var(--mut)}.mem .th{font-size:15px}
 @media(max-width:800px){.mem li{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="visitors"><div class="w">
+<!-- VISITORS-HIDDEN: 戻すときは次の行の hidden を消す -->
+<section id="visitors" hidden><div class="w">
   <h2><span lang="ja">ビジター<small class="jt">（系外惑星グループと共通）</small></span><span lang="en">Visitors <small class="jt">(shared with the exoplanet group)</small></span></h2>
   <table class="sem"><thead><tr>
     <th><span lang="ja">滞在期間</span><span lang="en">Dates</span></th>
