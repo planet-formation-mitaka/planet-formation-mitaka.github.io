@@ -24,6 +24,12 @@
    ===================================================================== */
 
 window.PAPERS_TEXT = `
+日付: 2026/12/24
+タイトル: Quantifying Partial Cold Trapping and Strong Volatile Depletion in the Ultra-hot Jupiter TOI-1518 b
+著者: Yuya Hayashi, Stevanus Kristianto Nugroho, Kazumasa Ohno, et al.
+雑誌: arXiv:2612.40497
+URL: https://arxiv.org/abs/2612.40497
+
 日付: 2026/12/15
 タイトル: Spatially Resolved Gas Surface Densities in the HD 169142 disc from Pressure-broadened CO Line Wings
 著者: Tomohiro C. Yoshida, Hideko Nomura, Sean M. Andrews, et al.
