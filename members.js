@@ -103,8 +103,8 @@ URL: https://yinhaowu.com/
 
 名前: 芝池 諭人
 Name: Yuhito Shibaike
-職位: 特別客員研究員（本務：天文シミュレーションプロジェクト）
-Position: Research Affiliate (primary: Center for Computational Astrophysics)
+職位: 特別客員研究員
+Position: Research Affiliate
 所属: 科学研究部
 テーマ: 周惑星円盤のダスト成長、衛星形成、ALMA観測
 Theme: Dust evolution in circumplanetary disks, satellite formation, ALMA observations
